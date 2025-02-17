@@ -3,7 +3,8 @@
 
 S# (Simple Stack Script) is a lightweight, stack-based programming language designed for simplicity and power. It combines stack-based execution with variable support, making it an excellent choice for scripting, automation, and embedded systems. This is our official Wiki page hosted on GitHub!
 
-## Important: We are now an officially published Python package!!!
+> [!IMPORTANT]
+> We are now an officially published Python package!!! Find us on PyPI, our project name is `simplestackscript`. Download on pip!
 
 ## 🚀 Features
 
