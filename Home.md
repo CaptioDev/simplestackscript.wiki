@@ -134,6 +134,6 @@ PRINT "Done!"
 HALT
 ```
 
-💡 Contributing
+## 💡 Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request. If you want to email us, contact at: sapinyo@proton.me
